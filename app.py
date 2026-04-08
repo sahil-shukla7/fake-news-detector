@@ -1,5 +1,8 @@
 import streamlit as st
 import pickle
+import os
+if not os.path.exists("model/model.pkl"):
+    os.system("python train.py")
 
 # ── Load model ─────────────────────────────────────
 @st.cache_resource
